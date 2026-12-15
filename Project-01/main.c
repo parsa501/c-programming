@@ -25,8 +25,6 @@
 //   return 0;
 // }
 
-
-
 // #include <stdio.h>
 // int main()
 // {
@@ -43,19 +41,33 @@
 //   return 0;
 // }
 
-#include <stdio.h>
+// #include <stdio.h>
 
-int main()
-{
-    int sum = 0;
+// int main()
+// {
+//   int sum = 0;
 
-    for (int i = 1; i <= 100; i++)
-    {
-        sum += i;
-    }
+//   for (int i = 1; i <= 100; i++)
+//   {
+//     sum += i;
+//   }
 
-    printf("Sum = %d", sum);
+//   printf("Sum = %d", sum);
 
-    return 0;
-}
+//   return 0;
+// }
 
+// #include <stdio.h>
+
+// int main()
+// {
+//   int i = 1;
+
+//   while (i <= 100)
+//   {
+//     printf("sum : %d\n", i);
+//     i++;
+//   }
+
+//   return 0;
+// }
