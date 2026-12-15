@@ -1,0 +1,45 @@
+// #include <stdio.h>
+// int main()
+// {
+//   double grade;
+//   char q_grade = 'F';
+
+//   printf("Enter the grade as a floating point number: ");
+//   scanf("%lf", &grade);
+
+//   if (grade < 0 || grade > 20)
+//     printf("Invalid grade.");
+//   else if (grade < 12)
+//     q_grade = 'F';
+//   else if (grade < 16)
+//     q_grade = 'D';
+//   else if (grade < 18)
+//     q_grade = 'C';
+//   else if (grade < 19)
+//     q_grade = 'B';
+//   else
+//     q_grade = 'A';
+
+//   printf("The grade is: %c", q_grade);
+
+//   return 0;
+// }
+
+
+
+// #include <stdio.h>
+// int main()
+// {
+//   int a, b, c;
+
+//   printf("Enter three sides of triangle: ");
+//   scanf("%d %d %d", &a, &b, &c);
+
+//   if (a + b > c && a + c > b && b + c > a)
+//     printf("It is a triangle.");
+//   else
+//     printf("It is not a triangle.");
+
+//   return 0;
+// }
+
