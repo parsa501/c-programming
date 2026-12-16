@@ -89,3 +89,20 @@
 
 // }
 
+
+#include <stdio.h>
+
+int main() {
+    float a, b, sum, average;
+
+    scanf("%f %f", &a, &b);
+
+    sum = a + b;
+    average = sum / 2;
+
+    printf("Sum: %f\n", sum);
+    printf("Average: %.2f\n", average);
+
+    return 0;
+}
+
